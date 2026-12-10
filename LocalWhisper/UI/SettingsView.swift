@@ -136,6 +136,7 @@ struct ModelSettingsView: View {
                         Text("Spanish").tag("es")
                         Text("French").tag("fr")
                         Text("German").tag("de")
+                        Text("Italian").tag("it")
                         Text("Japanese").tag("ja")
                         Text("Korean").tag("ko")
                     }

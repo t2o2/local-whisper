@@ -134,6 +134,7 @@ actor TranscriptionService {
         let options = DecodingOptions(
             task: .transcribe,
             language: language.isEmpty ? nil : language,
+            detectLanguage: language.isEmpty,
             skipSpecialTokens: true,
             withoutTimestamps: true,
             promptTokens: promptTokens
